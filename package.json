@@ -1,0 +1,8 @@
+{
+  "name": "product-dimensions-estimator",
+  "version": "1.0.0",
+  "description": "AI-powered product dimensions estimator",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
